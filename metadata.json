@@ -1,0 +1,6 @@
+{
+  "name": "offgrid",
+  "description": "Conversational goal, blueprint, milestone, and habit tracker with weekly, monthly, and yearly roadmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
